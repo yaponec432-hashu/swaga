@@ -1,2 +1,4 @@
-###### sekai.best
-    "uptimeMonth": "100.00%", Mon Sep 14 19:55:50 UTC 2026
+###### sekai.best\n
+```
+    "uptime": "97.44%",
+```
