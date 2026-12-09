@@ -2,7 +2,7 @@
 name: Progrev hammama
 on:
   schedule:
-    - cron: '59 * * * *'
+    - cron: '51 * * * *'
       timezone: 'Europe/Moscow'
 
 permissions:
