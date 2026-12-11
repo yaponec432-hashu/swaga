@@ -9,8 +9,8 @@ permissions:
   contents: read
 
 concurrency:
-#  group: hammam
-  queue: max
+  group: hammam
+#  queue: max
 
 jobs:
   hammam:
