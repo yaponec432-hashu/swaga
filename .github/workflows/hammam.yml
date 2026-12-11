@@ -2,14 +2,14 @@
 name: Progrev hammama
 on:
   schedule:
-    - cron: '51 * * * *'
+    - cron: '49 * * * *'
       timezone: 'Europe/Moscow'
 
 permissions:
   contents: read
 
 concurrency:
-  group: hammam
+#  group: hammam
   queue: max
 
 jobs:
